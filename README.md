@@ -29,7 +29,7 @@
 <p>
   <a href="https://www.linkedin.com/in/wurood-ahmed-7717b4426?utm_source=share_via&utm_content=profile&utm_medium=member_ios">LinkedIn</a>
   ·
-  <a href="sefalane222261@gmail.com">Email</a>
+  <a href="mailto:sefalane222261@gmail.com">Email</a>
 </p>
 <br>
 <p align="center">
